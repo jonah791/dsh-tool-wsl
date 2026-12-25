@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/jonah791/dsh-tool-wsl"><img src="https://img.shields.io/badge/version-0.3.0-blue" alt="version"></a>
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="license">
+  <img src="https://img.shields.io/badge/License-PolyForm_Noncommercial_1.0.0-orange" alt="license">
   <img src="https://img.shields.io/badge/TypeScript-3178C6" alt="TypeScript">
   <img src="https://img.shields.io/badge/tests-41%20passed-brightgreen" alt="tests">
 </p>
@@ -144,7 +144,7 @@ WSL 进程运行在 Linux VM 内，**Windows 文件沙箱提供方（`dsh-pwsh-s
 
 ## License
 
-MIT © jonah791
+PolyForm Noncommercial License 1.0.0 © jonah791
 
 ---
 
